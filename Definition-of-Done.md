@@ -1,5 +1,3 @@
-# Definition of Done
-
 An issue (whether it be a user story, bug report, or feature request) is considered done if:
 
 - All tests pass in the pipeline.
