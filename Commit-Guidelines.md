@@ -42,3 +42,13 @@ Add more information about the commit, if you feel it adds value. You could writ
 ## Footer
 
 Reference the GitHub issue(s) related to this commit. `Refs: #123`
+
+# Examples
+
+```
+docs(frontend): add code snippets  
+
+Add code snippets for setting up frontend components
+
+Refs: #123
+```
