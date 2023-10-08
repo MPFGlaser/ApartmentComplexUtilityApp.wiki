@@ -21,7 +21,7 @@ To keep things simple, a handful of types have been specified for use:
 **chore**: Changes to build tools, linters, CI settings, etc.  
 **docs**: Adding to documentation.  
 **feat**: Feature.  
-**fix**: Fixing a bug.
+**fix**: Fixing a bug.  
 **perf**: Improving performance.  
 **refactor**: Code changes that don't fix or add anything.  
 **style**: Fixing code style issues.  
